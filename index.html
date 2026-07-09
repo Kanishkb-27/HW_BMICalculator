@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>BMI Calculator</h1>
+    <p>Enter your height and weight</p>
+    <form action="/calculate" method="POST">
+        <label>Height (in m)</label>
+        <input type="number" step="any" name="height" placeholder="ex-150" required>
+        <label>Weight (in kg)</label>
+        <input type="number" step="any" name="weight" placeholder="ex-50" required>
+        <button type="submit">Calculate</button>
+    </form>
+    {% if height,weight %}
+    <div class="result">
+        BMI: {{bmi}}
+    </div>
+    {% endif %}
+</body>
+</html>
